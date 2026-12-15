@@ -1,6 +1,21 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4efdf"><meta name="description" content="AI는 웃긴 발상을 찾으려다 어디서 헤맸을까? 농담의 초안과 수정 과정을 따라가 봅니다."><title>이게 어디가 웃긴데? — 농담 작업실</title><link rel="stylesheet" href="style.css"><script defer src="data/jokes.js"></script><script defer src="script.js"></script></head>
-<body><header class="topbar"><a class="wordmark" href="#top">COMEDY<span>GYM</span></a><span class="edition">농담 작업실</span><a href="#about" class="archive-link">이 작업에 대해</a></header><main id="top">
-<section id="intro" class="screen intro-screen"><p class="eyebrow">농담 한 편이 고쳐지는 동안</p><h1>이게 어디가<br><em>웃긴데?</em></h1><div class="intro-bottom"><p class="question">AI는 웃긴 발상을 찾으려다<br>어디서 헤맸을까?</p><div class="intro-copy"><p>일단 농담을 써 봤습니다. 다시 읽으니 이상한 데가 보였습니다. 그래서 웃기는 대상을 바꿔 보기도 하고, 결말을 새로 쓰기도 했습니다.</p><p>한 편씩 따라가 보세요. 마지막 판단은 직접 해 주세요.</p><button id="start" class="button primary">첫 번째 농담 보기</button></div></div><p class="margin-note">초안 · 막힌 지점 · 고친 원고</p></section>
-<section id="workshop" class="screen workshop" hidden aria-live="polite"><div class="section-head"><div><p id="progress" class="eyebrow"></p><h2 id="workshopTitle"></h2></div><button id="back" class="text-button">처음으로</button></div><p class="workshop-intro">한 소재에서 출발해 원고를 한 번 고쳤습니다. 아래 기록을 차례로 펼쳐 보세요.</p><div id="trail" class="trail"></div><div id="workshopAction" class="workshop-action"></div></section>
-<section id="about" class="archive"><div class="archive-title"><p class="eyebrow">작업 노트</p><h2>어디서<br>길을 바꿨나</h2></div><div class="archive-body"><p>여기에는 여덟 소재의 초안, AI의 비평, 수정본이 있습니다. 각 화면은 남아 있는 원고를 읽기 쉽게 순서대로 엮은 것입니다. 실제로 기록되지 않은 후보나 선택지는 만들어 넣지 않았습니다.</p><p>고친 원고가 반드시 더 웃긴 것은 아닙니다. 읽는 사람이 어디에서 웃었고 어디에서 멈췄는지 살펴보려는 작업입니다.</p><p class="archive-foot">선택 기록은 이 브라우저에만 저장됩니다. 서버로 전송하거나 다른 관객의 결과와 합산하지 않습니다.</p></div></section></main><footer><span>COMEDYGYM</span><span>농담은 고쳤다. 웃겼는지는 아직 모른다.</span><a href="#top">위로</a></footer></body></html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이게 어디가 웃긴데? · AI 농담 수정실</title>
+<link rel="stylesheet" href="style.css?v=1215a">
+<script defer src="data/projects.js?v=1215a"></script>
+<script defer src="script.js?v=1215a"></script>
+</head>
+<body>
+<header><div class="wrap bar"><h1><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M5 17H12Q17 17 18 12T28 7M12 17Q17 17 18 22T28 27" stroke="currentColor" stroke-width="3" fill="none"/><circle cx="5" cy="17" r="5"/><circle cx="28" cy="7" r="5"/><circle cx="28" cy="27" r="5"/></svg>이게 어디가 웃긴데?</h1><span>AI 농담 수정실</span></div></header>
+<main class="wrap">
+<nav id="topicTabs" aria-label="농담 소재"></nav>
+<section class="board">
+<div class="tools"><b>수정 과정</b><div class="legend"><span>원고</span><span>피드백</span><span>비교</span><span>추천</span></div><div class="jump"><button id="showStart">초안</button><button id="showRecommended">추천작</button></div></div>
+<div class="graph-scroll"><div id="graph" aria-label="수정 경로"></div></div>
+</section>
+<article id="focusCard" aria-live="polite"></article>
+<nav id="connections" aria-label="연결된 기록"></nav>
+</main></body></html>
